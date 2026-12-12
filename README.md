@@ -10,6 +10,6 @@ CS undergrad at the University of Arkansas (B.S. May 2027) and founder of Raney 
 
 **Also:** [AlloScan](https://github.com/ckirby04/AlloScan) (single-cell transcriptomics for kidney transplant rejection) · [SwingScan](https://github.com/ckirby04/SwingScan) (pose estimation) · [Nemesis](https://github.com/ckirby04/Nemesis) (poker EV simulation)
 
-Incoming Software Engineer, Walmart Global Tech (2027).
+Incoming Software Engineer, Walmart Global Tech (July 2027).
 
 📫 crkirby@uark.edu
