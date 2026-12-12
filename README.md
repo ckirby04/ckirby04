@@ -1,24 +1,15 @@
 # Clark Kirby
 
-CS undergrad at the University of Arkansas (B.S. expected May 2027), working on
-deep learning for 3D medical image segmentation.
+CS undergrad at the University of Arkansas (B.S. May 2027) and founder of Raney Laboratories, working on deep learning for 3D medical image segmentation.
 
-Most of my time goes to brain metastasis segmentation — ensemble
-architectures over nnU-Net and SwinUNETR backbones, with a focus on
-small-lesion performance. I presented this work at the UAMS Radiology
-Research Symposium in April 2026.
+**Brain metastasis segmentation.** Ensembles over nnU-Net and SwinUNETR backbones, focused on the hardest case: small lesions. Presented at the UAMS Radiology Research Symposium (April 2026); preprint in progress.
 
-**Currently:** running [ANP](https://github.com/ckirby04/ANP), a
-pre-registered study of dynamic sparse training in 3D segmentation — testing
-whether a network reallocates capacity across layers better than nnU-Net
-auto-configures it. Writing up the metastasis segmentation results as a
-preprint.
+**[ANP](https://github.com/ckirby04/ANP).** A pre-registered study of dynamic sparse training: given a fixed connection budget, does a 3D segmentation network move capacity between layers somewhere nnU-Net's auto-configuration and known priors (ERK) don't predict? Gates are frozen before any run, and null results get reported.
 
-**Also:** [AlloScan](https://github.com/ckirby04/AlloScan) (single-cell
-transcriptomics for renal allograft rejection),
-[SwingScan](https://github.com/ckirby04/SwingScan) (pose estimation),
-[Nemesis](https://github.com/ckirby04/Nemesis) (poker EV simulation).
+**How I work.** I run my experiments through a multi-agent research system I built: AI agents propose, implement and audit experiments, while the evaluation, pre-registrations and held-out data stay out of their reach. Every result is multi-seed and compared against our own baseline, with a paired confidence interval.
 
-Future Software Engineer at Walmart Global Tech, Fall 2027.
+**Also:** [AlloScan](https://github.com/ckirby04/AlloScan) (single-cell transcriptomics for kidney transplant rejection) · [SwingScan](https://github.com/ckirby04/SwingScan) (pose estimation) · [Nemesis](https://github.com/ckirby04/Nemesis) (poker EV simulation)
 
-- crkirby@uark.edu
+Incoming Software Engineer, Walmart Global Tech (2027).
+
+📫 crkirby@uark.edu
