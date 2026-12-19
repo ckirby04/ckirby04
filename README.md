@@ -1,10 +1,10 @@
 # Clark Kirby
 
-CS undergrad at the University of Arkansas (B.S. May 2027) and founder of Raney Laboratories, working on deep learning for 3D medical image segmentation.
+CS undergrad at the University of Arkansas (B.S. May 2027) and founder of Raney Laboratories, working on deep learning for 3D medical imaging.
 
-**Brain metastasis segmentation.** Ensembles over nnU-Net and SwinUNETR backbones, focused on the hardest case: small lesions. Presented at the UAMS Radiology Research Symposium (April 2026); preprint in progress.
+**Brain metastasis detection.** Finding the small lesions that radiologists and current tools most often miss on brain MRI. Presented at the UAMS Radiology Research Symposium (April 2026); preprint in progress.
 
-**[ANP](https://github.com/ckirby04/ANP).** A pre-registered study of dynamic sparse training: given a fixed connection budget, does a 3D segmentation network move capacity between layers somewhere nnU-Net's auto-configuration and known priors (ERK) don't predict? Gates are frozen before any run, and null results get reported.
+**Efficient neural networks.** A pre-registered study on making 3D segmentation networks cheaper to train and run without losing accuracy. Details to come.
 
 **How I work.** I run my experiments through a multi-agent research system I built: AI agents propose, implement and audit experiments, while the evaluation, pre-registrations and held-out data stay out of their reach. Every result is multi-seed and compared against our own baseline, with a paired confidence interval.
 
@@ -12,4 +12,4 @@ CS undergrad at the University of Arkansas (B.S. May 2027) and founder of Raney 
 
 Incoming Software Engineer, Walmart Global Tech (July 2027).
 
-📫 crkirby@uark.edu
+📫 clarkkirby04@gmail.com
