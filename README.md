@@ -1,6 +1,6 @@
 # Clark Kirby
 
-CS undergrad at the University of Arkansas (B.S. May 2027) and founder of Raney Laboratories, working on deep learning for 3D medical imaging.
+CS undergrad at the University of Arkansas (B.S. May 2027) and founder of [Raney Laboratories](https://raneylaboratories.com), working on deep learning for 3D medical imaging.
 
 **Brain metastasis detection.** Finding the small lesions that radiologists and current tools most often miss on brain MRI. Presented at the UAMS Radiology Research Symposium (April 2026); preprint in progress.
 
